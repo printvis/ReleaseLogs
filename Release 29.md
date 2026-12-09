@@ -2,7 +2,7 @@
 # PrintVis 29 releases
 |PrintVis Version|BC 29.0 | BC 29.1 |Log|Date|
 |---|---| ---|---|---|
-|29.0.0.3|[Download](https://printvis.blob.core.windows.net/releases/pv365bc-29/29.0/0.3/29.0%20RuntimePackages.zip)| [Download](https://printvis.blob.core.windows.net/releases/pv365bc-29/29.0/0.3/29.1%20RuntimePackages.zip)|[Download]()|09/12/2026|
+|29.0.0.3|[Download](https://printvis.blob.core.windows.net/releases/pv365bc-29/29.0/0.3/29.0%20RuntimePackages.zip)| [Download](https://printvis.blob.core.windows.net/releases/pv365bc-29/29.0/0.3/29.1%20RuntimePackages.zip)|[Download](https://printvis.blob.core.windows.net/releases/pv365bc-29/29.0/0.3/29.0.0.3%20release%20log.xlsx)|09/12/2026|
 
 |PrintVis Version|BC 29.0 | BC 29.1 |Log|Date|
 |---|---| ---|---|---|
